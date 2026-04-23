@@ -1,0 +1,25 @@
+# 🔥 Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔥 Ambiente virtual (se usar no futuro)
+venv/
+.env/
+
+# 🔥 Logs
+*.log
+
+# 🔥 VSCode
+.vscode/
+
+# 🔥 Sistema operacional
+.DS_Store
+Thumbs.db
+
+# 🔥 Docker (opcional)
+*.pid
+
+# 🔥 Banco local (se usar SQLite futuramente)
+*.sqlite3
