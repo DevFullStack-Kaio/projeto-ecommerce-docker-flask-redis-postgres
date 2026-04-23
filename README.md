@@ -32,8 +32,16 @@ docker compose up --build
 🌐 Acesso
 
 A aplicação estará disponível em:
-
 http://localhost:8000
+
+📌 Testando a API
+Criar produto
+curl -X POST http://localhost:8000/produtos \
+-H "Content-Type: application/json" \
+-d '{"nome": "Produto 1", "preco": 10}'
+Listar produtos em:
+http://localhost:8000/produtos
+A rota `/produtos` demonstra a persistência de dados em PostgreSQL, evidenciando o funcionamento da API REST integrada ao banco de dados.
 
 📡 Endpoints da API
 🔹 Página inicial
